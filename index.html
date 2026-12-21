@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 2959 · Home Guardian · Pets</title><meta name="description" content="Simple weekly care for dogs and cats">
+<style>
+:root{--c:#db2777;--soft:#fdf2f8}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--soft);color:#1c1917}
+header{background:var(--c);color:#fff;padding:1.2rem}header h1{margin:.2rem 0;font-size:1.5rem}.icon{font-size:2.2rem}
+main{max-width:960px;margin:auto;padding:1rem;display:grid;gap:1rem}section{background:#fff;border-radius:14px;padding:1rem;box-shadow:0 2px 8px #0002}
+button,select,input,textarea{font:inherit;padding:.45rem .6rem;border-radius:8px;border:1px solid #a8a29e}button{background:var(--c);color:#fff;border:0;cursor:pointer;margin:.15rem}
+button.ghost{background:#fff;color:var(--c);border:1px solid var(--c)}
+.card{border:1px solid #e7e5e4;border-radius:10px;padding:.7rem;margin:.5rem 0}label{display:block;margin:.4rem 0}
+textarea{width:100%;min-height:90px}footer{text-align:center;padding:1rem;color:#57534e}
+.layout1 section{border-left:6px solid var(--c)}.layout2 section{border-top:6px solid var(--c)}
+.layout3 main{max-width:760px}.layout3 section{border-radius:4px}.layout4 section{border:2px dashed var(--c)}
+.bar{height:14px;background:#e7e5e4;border-radius:7px;overflow:hidden}.bar div{height:100%;background:var(--c)}
+</style></head><body class="layout4">
+<header><div class="icon">🐾</div><h1 id="h1"></h1><p id="tag"></p>
+<label>🌐 <select id="lang"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section><h2 id="toolH"></h2><div id="tool" data-tool="pets"></div></section>
+<section><h2 id="factsH"></h2><input id="q" type="search" style="width:100%"><div id="facts"></div></section>
+<section><h2 id="quizH"></h2><div id="quiz"></div><button id="check"></button> <strong id="score"></strong><div id="feedback"></div></section>
+<section><h2 id="notesH"></h2><textarea id="notes"></textarea><p id="saveNote"></p></section>
+</main><footer>ARA 2959 · <a href="https://allyxzs.github.io/ara2999/" id="home"></a></footer>
+<script>
+const D={"num": 2959, "role": 4, "theme": "pets", "kind": "checklist", "content": {"facts": [{"en": "Dogs need daily walks and play for physical health and to avoid boredom and destructive behavior at home.", "es": "Los perros necesitan paseos y juego diarios para su salud física y para evitar el aburrimiento y las conductas destructivas en casa.", "pt": "Cães precisam de passeios e brincadeiras diárias para a saúde física e para evitar tédio e comportamento destrutivo em casa."}, {"en": "Cats groom themselves, but regular brushing reduces hairballs and helps you spot skin problems early.", "es": "Los gatos se acicalan solos, pero el cepillado regular reduce las bolas de pelo y ayuda a detectar problemas de piel pronto.", "pt": "Gatos se limpam sozinhos, mas a escovação regular reduz bolas de pelo e ajuda a perceber problemas de pele cedo."}, {"en": "Fresh water should always be available; dogs and cats dehydrate quickly, especially in hot weather.", "es": "El agua fresca debe estar siempre disponible; perros y gatos se deshidratan rápido, sobre todo con calor.", "pt": "Água fresca deve estar sempre disponível; cães e gatos desidratam rápido, principalmente no calor."}, {"en": "Vaccines and parasite prevention follow a schedule set by a veterinarian, who also checks teeth, weight and overall health.", "es": "Las vacunas y la prevención de parásitos siguen un calendario definido por el veterinario, que también revisa dientes, peso y salud general.", "pt": "Vacinas e prevenção de parasitas seguem um calendário definido pelo veterinário, que também avalia dentes, peso e saúde geral."}, {"en": "Chocolate, onions, grapes and xylitol are toxic to dogs, and lilies are especially dangerous for cats.", "es": "El chocolate, la cebolla, las uvas y el xilitol son tóxicos para los perros, y los lirios son especialmente peligrosos para los gatos.", "pt": "Chocolate, cebola, uvas e xilitol são tóxicos para cães, e lírios são especialmente perigosos para gatos."}, {"en": "This content is general information and does not replace a veterinarian, especially if your pet stops eating or seems in pain.", "es": "Este contenido es información general y no sustituye al veterinario, sobre todo si tu mascota deja de comer o parece sentir dolor.", "pt": "Este conteúdo é informação geral e não substitui o veterinário, principalmente se o pet parar de comer ou parecer sentir dor."}], "items": [{"amount": 210, "detail": {"en": "Split into daily walks with a leash; adjust distance to age, size and health, guided by your vet.", "es": "Divide en paseos diarios con correa; ajusta la distancia a la edad, el tamaño y la salud, con orientación del veterinario.", "pt": "Divida em passeios diários com guia; ajuste a distância à idade, ao porte e à saúde, com orientação do veterinário."}, "name": {"en": "Walks and outdoor play (dog)", "es": "Paseos y juego al aire libre (perro)", "pt": "Passeios e brincadeira ao ar livre (cão)"}}, {"amount": 30, "detail": {"en": "Brush gently in the direction of the hair, a few times a week; long coats need more sessions.", "es": "Cepilla con suavidad en la dirección del pelo, varias veces por semana; el pelo largo necesita más sesiones.", "pt": "Escove com delicadeza no sentido do pelo, algumas vezes por semana; pelos longos pedem mais sessões."}, "name": {"en": "Brushing coat", "es": "Cepillado del pelaje", "pt": "Escovação do pelo"}}, {"amount": 35, "detail": {"en": "Scoop the litter box daily and wash it weekly; pick up dog waste on every walk.", "es": "Retira los desechos del arenero a diario y lávalo cada semana; recoge las heces del perro en cada paseo.", "pt": "Retire os dejetos da caixa de areia diariamente e lave-a toda semana; recolha as fezes do cão em cada passeio."}, "name": {"en": "Litter box / waste cleanup", "es": "Limpieza del arenero / desechos", "pt": "Limpeza da caixa de areia / dejetos"}}, {"amount": 15, "detail": {"en": "Use pet toothpaste and a soft brush a few times a week; never use human toothpaste. This does not replace veterinary dental checks.", "es": "Usa pasta para mascotas y un cepillo suave varias veces por semana; nunca uses pasta humana. Esto no sustituye la revisión dental del veterinario.", "pt": "Use pasta própria para pets e escova macia algumas vezes por semana; nunca use pasta humana. Isso não substitui a avaliação dentária do veterinário."}, "name": {"en": "Teeth care", "es": "Cuidado de los dientes", "pt": "Cuidado com os dentes"}}, {"amount": 70, "detail": {"en": "Rotate toys, hide treats and teach simple cues in short daily sessions to prevent boredom.", "es": "Alterna juguetes, esconde premios y enseña órdenes sencillas en sesiones cortas diarias para evitar el aburrimiento.", "pt": "Alterne brinquedos, esconda petiscos e ensine comandos simples em sessões curtas diárias para evitar o tédio."}, "name": {"en": "Play and mental stimulation", "es": "Juego y estimulación mental", "pt": "Brincadeira e estímulo mental"}}, {"amount": 10, "detail": {"en": "Look at ears, eyes, skin, paws and appetite once a week; note changes and tell your veterinarian.", "es": "Observa orejas, ojos, piel, patas y apetito una vez por semana; anota cambios y avisa al veterinario.", "pt": "Observe orelhas, olhos, pele, patas e apetite uma vez por semana; anote mudanças e avise o veterinário."}, "name": {"en": "Health check at home", "es": "Revisión de salud en casa", "pt": "Checagem de saúde em casa"}}], "name": {"en": "Pets", "es": "Mascotas", "pt": "Animais de Estimação"}, "quiz": [{"answer": 1, "options": [{"en": "Plain cooked carrot", "es": "Zanahoria cocida sola", "pt": "Cenoura cozida pura"}, {"en": "Chocolate", "es": "Chocolate", "pt": "Chocolate"}, {"en": "Plain rice", "es": "Arroz solo", "pt": "Arroz puro"}], "q": {"en": "Which food is toxic to dogs?", "es": "¿Qué alimento es tóxico para los perros?", "pt": "Qual alimento é tóxico para cães?"}}, {"answer": 0, "options": [{"en": "It reduces hairballs and reveals skin issues", "es": "Reduce las bolas de pelo y revela problemas de piel", "pt": "Reduz bolas de pelo e revela problemas de pele"}, {"en": "It replaces vaccination", "es": "Sustituye la vacunación", "pt": "Substitui a vacinação"}, {"en": "Cats cannot groom at all", "es": "Los gatos no se acicalan en absoluto", "pt": "Gatos não se limpam de jeito nenhum"}], "q": {"en": "Why brush a cat regularly?", "es": "¿Por qué cepillar a un gato con regularidad?", "pt": "Por que escovar um gato regularmente?"}}, {"answer": 2, "options": [{"en": "Wait a week to see", "es": "Esperar una semana a ver", "pt": "Esperar uma semana para ver"}, {"en": "Give human painkillers", "es": "Dar analgésicos humanos", "pt": "Dar analgésicos humanos"}, {"en": "See a veterinarian promptly", "es": "Acudir pronto a un veterinario", "pt": "Procurar um veterinário rapidamente"}], "q": {"en": "Your pet stops eating and seems in pain. What should you do?", "es": "Tu mascota dejó de comer y parece sentir dolor. ¿Qué hacer?", "pt": "Seu pet parou de comer e parece sentir dor. O que fazer?"}}], "tagline": {"en": "Simple weekly care for dogs and cats", "es": "Cuidados semanales sencillos para perros y gatos", "pt": "Cuidados semanais simples para cães e gatos"}, "terms": [{"def": {"en": "Shots that protect pets against serious diseases, given on a vet's schedule.", "es": "Vacunas que protegen a las mascotas de enfermedades graves, aplicadas según el calendario del veterinario.", "pt": "Vacinas que protegem os pets de doenças graves, aplicadas no calendário do veterinário."}, "term": {"en": "Vaccination", "es": "Vacunación", "pt": "Vacinação"}}, {"def": {"en": "Surgery that prevents reproduction and can reduce some health and behavior problems.", "es": "Cirugía que impide la reproducción y puede reducir algunos problemas de salud y conducta.", "pt": "Cirurgia que impede a reprodução e pode reduzir alguns problemas de saúde e comportamento."}, "term": {"en": "Neutering / spaying", "es": "Castración / esterilización", "pt": "Castração"}}, {"def": {"en": "A tiny implanted identifier that helps reunite a lost pet with its owner.", "es": "Un identificador diminuto implantado que ayuda a reunir a una mascota perdida con su dueño.", "pt": "Um identificador minúsculo implantado que ajuda a reunir um pet perdido com o dono."}, "term": {"en": "Microchip", "es": "Microchip", "pt": "Microchip"}}, {"def": {"en": "Toys, scents and activities that stimulate a pet's mind and natural instincts.", "es": "Juguetes, olores y actividades que estimulan la mente y los instintos naturales de la mascota.", "pt": "Brinquedos, cheiros e atividades que estimulam a mente e os instintos naturais do pet."}, "term": {"en": "Enrichment", "es": "Enriquecimiento ambiental", "pt": "Enriquecimento ambiental"}}], "unit": {"en": "min/week", "es": "min/semana", "pt": "min/semana"}}, "str": {"en": {"facts": "Home facts", "search": "Search facts…", "quiz": "Quiz", "score": "Score", "check": "Check answers", "tool": "Theme tool", "notes": "My notes", "fav": "Favorite", "save": "Saved locally in your browser.", "correct": "Correct!", "wrong": "Not quite.", "home": "Catalog hub", "total": "Total", "selected": "Selected", "glossary": "Key terms", "servings": "Servings / guests", "scaled": "Scaled amounts", "width": "Room width (m)", "length": "Room length (m)", "area": "Room area (m²):", "piece": "Piece", "share": "of the room", "lux": "Target light (lux)", "lumens": "Lumens needed (approx.):", "wake": "Wake-up time", "bedtimes": "Suggested bedtimes (90-min cycles + ~14 min to fall asleep):", "cycles": "cycles", "add": "Add", "item": "Item", "qty": "Qty", "price": "Price each", "records": "My records", "remove": "Remove", "grandTotal": "Estimated total:", "reference": "Reference list", "volume": "Home volume to pack (m³)", "boxVol": "Box volume (m³)", "boxes": "Boxes needed (approx.):", "goal": "Savings goal (BRL)", "months": "Months", "monthly": "Save per month:", "pagesLeft": "Pages left", "pagesDay": "Pages per day", "days": "Days to finish:", "finish": "Finish date (approx.):", "plan": "My plan", "generate": "Generate", "checklist": "Checklist", "logTitle": "Title", "logDetail": "Detail"}, "pt": {"facts": "Fatos da casa", "search": "Buscar fatos…", "quiz": "Quiz", "score": "Pontos", "check": "Conferir respostas", "tool": "Ferramenta do tema", "notes": "Minhas notas", "fav": "Favorito", "save": "Salvo localmente no seu navegador.", "correct": "Correto!", "wrong": "Não foi dessa vez.", "home": "Hub catálogo", "total": "Total", "selected": "Selecionado", "glossary": "Termos-chave", "servings": "Porções / convidados", "scaled": "Quantidades ajustadas", "width": "Largura do cômodo (m)", "length": "Comprimento do cômodo (m)", "area": "Área do cômodo (m²):", "piece": "Móvel", "share": "do cômodo", "lux": "Luz desejada (lux)", "lumens": "Lúmens necessários (aprox.):", "wake": "Hora de acordar", "bedtimes": "Horários sugeridos para dormir (ciclos de 90 min + ~14 min para adormecer):", "cycles": "ciclos", "add": "Adicionar", "item": "Item", "qty": "Qtd.", "price": "Preço unitário", "records": "Meus registros", "remove": "Remover", "grandTotal": "Total estimado:", "reference": "Lista de referência", "volume": "Volume a embalar (m³)", "boxVol": "Volume da caixa (m³)", "boxes": "Caixas necessárias (aprox.):", "goal": "Meta de economia (R$)", "months": "Meses", "monthly": "Guardar por mês:", "pagesLeft": "Páginas restantes", "pagesDay": "Páginas por dia", "days": "Dias para terminar:", "finish": "Data de término (aprox.):", "plan": "Meu plano", "generate": "Gerar", "checklist": "Checklist", "logTitle": "Título", "logDetail": "Detalhe"}, "es": {"facts": "Datos del hogar", "search": "Buscar datos…", "quiz": "Cuestionario", "score": "Puntos", "check": "Revisar respuestas", "tool": "Herramienta del tema", "notes": "Mis notas", "fav": "Favorito", "save": "Guardado localmente en tu navegador.", "correct": "¡Correcto!", "wrong": "No es esa.", "home": "Hub catálogo", "total": "Total", "selected": "Seleccionado", "glossary": "Términos clave", "servings": "Porciones / invitados", "scaled": "Cantidades ajustadas", "width": "Ancho de la habitación (m)", "length": "Largo de la habitación (m)", "area": "Área de la habitación (m²):", "piece": "Mueble", "share": "de la habitación", "lux": "Luz deseada (lux)", "lumens": "Lúmenes necesarios (aprox.):", "wake": "Hora de despertar", "bedtimes": "Horarios sugeridos para dormir (ciclos de 90 min + ~14 min para dormirse):", "cycles": "ciclos", "add": "Añadir", "item": "Artículo", "qty": "Cant.", "price": "Precio unitario", "records": "Mis registros", "remove": "Quitar", "grandTotal": "Total estimado:", "reference": "Lista de referencia", "volume": "Volumen a embalar (m³)", "boxVol": "Volumen de la caja (m³)", "boxes": "Cajas necesarias (aprox.):", "goal": "Meta de ahorro (BRL)", "months": "Meses", "monthly": "Ahorrar por mes:", "pagesLeft": "Páginas restantes", "pagesDay": "Páginas por día", "days": "Días para terminar:", "finish": "Fecha de fin (aprox.):", "plan": "Mi plan", "generate": "Generar", "checklist": "Lista", "logTitle": "Título", "logDetail": "Detalle"}}, "toolTitle": {"en": "Pet care weekly plan", "pt": "Plano semanal de cuidados com pets", "es": "Plan semanal de cuidado de mascotas"}, "roleNames": {"en": "Home Guardian", "pt": "Guardião da Casa", "es": "Guardián de la Casa"}};
+const NS='ara2959:';
+let lang=localStorage.getItem(NS+'lang')||'en';
+const $=id=>document.getElementById(id);
+const S=()=>D.str[lang], C=()=>D.content;
+const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num=v=>Number(v).toLocaleString(undefined,{maximumFractionDigits:2});
+function glossary(){return `<h3>${S().glossary}</h3>`+C().terms.map(t=>`<div class="card"><strong>${escH(t.term[lang])}</strong> — ${escH(t.def[lang])}</div>`).join('')}
+function reference(){return `<h3>${S().reference}</h3>`+C().items.map(i=>`<div class="card"><strong>${escH(i.name[lang])}</strong> · ${num(i.amount)} ${escH(C().unit[lang])}<br><small>${escH(i.detail[lang])}</small></div>`).join('')}
+function tool(){
+ const el=$('tool'), k=D.kind;
+ if(k==='scale'){
+  const base=C().base||1;
+  el.innerHTML=`<label>${S().servings} <input id="n" type="number" value="${base}" min="1"></label><h3>${S().scaled}</h3><div id="out"></div>`+glossary();
+  const upd=()=>{const f=Math.max(1,+$('n').value||base)/base;
+   $('out').innerHTML=C().items.map(i=>`<div class="card"><strong>${escH(i.name[lang])}</strong>: ${num(i.amount*f)} ${escH(C().unit[lang])}<br><small>${escH(i.detail[lang])}</small></div>`).join('')};
+  $('n').oninput=upd;upd();
+ }
+ else if(k==='checklist'){
+  const done=JSON.parse(localStorage.getItem(NS+'plan')||'[]');
+  el.innerHTML=`<h3>${S().checklist}</h3>`+C().items.map((i,x)=>`<label><input type="checkbox" class="ck" value="${x}" ${done.includes(x)?'checked':''}> <strong>${escH(i.name[lang])}</strong> · ${num(i.amount)} ${escH(C().unit[lang])}<br><small>${escH(i.detail[lang])}</small></label>`).join('')+
+  `<div class="bar"><div id="bar" style="width:0%"></div></div><p id="tot"></p><button id="gen">${S().generate}</button><div class="card" id="out"></div>`+glossary();
+  const upd=()=>{const sel=[...el.querySelectorAll('.ck:checked')];const tot=sel.reduce((a,y)=>a+C().items[y.value].amount,0);
+   $('bar').style.width=(sel.length/C().items.length*100)+'%';
+   $('tot').textContent=S().selected+': '+sel.length+'/'+C().items.length+' · '+S().total+': '+num(tot)+' '+C().unit[lang];
+   localStorage.setItem(NS+'plan',JSON.stringify(sel.map(y=>+y.value)))};
+  el.querySelectorAll('.ck').forEach(x=>x.onchange=upd);upd();
+  $('gen').onclick=()=>{const sel=[...el.querySelectorAll('.ck:checked')].map(y=>C().items[y.value].name[lang]);
+   $('out').textContent=S().plan+': '+(sel.join(' → ')||'—')};
+ }
+ else if(k==='area'){
+  el.innerHTML=`<label>${S().width} <input id="w" type="number" value="4" min="0.5" step="0.1"></label>
+  <label>${S().length} <input id="l" type="number" value="5" min="0.5" step="0.1"></label>
+  <label>${S().piece} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${num(i.amount)} m²)</option>`).join('')}</select></label>
+  <div class="card" id="info"></div><p id="out"></p><div class="bar"><div id="bar" style="width:0%"></div></div>`+reference()+glossary();
+  const upd=()=>{const area=Math.max(0.1,+$('w').value)*Math.max(0.1,+$('l').value);const i=C().items[$('sel').value];
+   const pct=Math.min(100,i.amount/area*100);$('bar').style.width=pct+'%';
+   $('info').innerHTML=`<strong>${escH(i.name[lang])}</strong><br><small>${escH(i.detail[lang])}</small>`;
+   $('out').textContent=S().area+' '+num(area)+' · '+i.name[lang]+' = '+num(pct)+'% '+S().share};
+  ['w','l','sel'].forEach(id=>$(id).oninput=upd);upd();
+ }
+ else if(k==='lumens'){
+  el.innerHTML=`<label>${S().width} <input id="w" type="number" value="4" min="0.5" step="0.1"></label>
+  <label>${S().length} <input id="l" type="number" value="5" min="0.5" step="0.1"></label>
+  <label>${S().piece} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${num(i.amount)} lux)</option>`).join('')}</select></label>
+  <label>${S().lux} <input id="lux" type="number" value="300" min="10" step="10"></label><p id="out"></p>`+reference()+glossary();
+  $('sel').onchange=()=>{$('lux').value=C().items[$('sel').value].amount;upd()};
+  const upd=()=>{const area=Math.max(0.1,+$('w').value)*Math.max(0.1,+$('l').value);
+   $('out').textContent=S().area+' '+num(area)+' · '+S().lumens+' '+num(Math.round(area*Math.max(10,+$('lux').value)))};
+  ['w','l','lux'].forEach(id=>$(id).oninput=upd);upd();
+ }
+ else if(k==='sleep'){
+  el.innerHTML=`<label>${S().wake} <input id="wake" type="time" value="07:00"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{const [h,m]=($('wake').value||'07:00').split(':').map(Number);const wake=h*60+m;
+   const opts=[6,5,4].map(c=>{let t=(wake-c*90-14)%1440;if(t<0)t+=1440;
+    return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')+' ('+c+' '+S().cycles+')'});
+   $('out').textContent=S().bedtimes+' '+opts.join(' · ')};
+  $('wake').oninput=upd;upd();
+ }
+ else if(k==='shopping'){
+  el.innerHTML=`<label>${S().item} <input id="t1"></label><label>${S().qty} <input id="t2" type="number" value="1" min="1"></label>
+  <label>${S().price} <input id="t3" type="number" value="0" min="0" step="0.01"></label><button id="add">${S().add}</button>
+  <h3>${S().records}</h3><ul id="list"></ul><p id="tot"></p>`+reference()+glossary();
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'shop')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.t)}</strong> × ${r.q} — ${num(r.q*r.p)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('tot').textContent=S().grandTotal+' '+num(a.reduce((s,r)=>s+r.q*r.p,0));
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'shop',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'shop')||'[]');
+   a.push({t:$('t1').value,q:Math.max(1,+$('t2').value||1),p:Math.max(0,+$('t3').value||0)});
+   localStorage.setItem(NS+'shop',JSON.stringify(a));$('t1').value='';draw()};
+  draw();
+ }
+ else if(k==='log'){
+  el.innerHTML=`<label>${S().logTitle} <input id="t1"></label><label>${S().logDetail} <input id="t2"></label>
+  <button id="add">${S().add}</button><h3>${S().records}</h3><ul id="list"></ul>`+reference()+glossary();
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.t)}</strong> — ${escH(r.d)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'log',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   a.push({t:$('t1').value,d:$('t2').value});localStorage.setItem(NS+'log',JSON.stringify(a));$('t1').value=$('t2').value='';draw()};
+  draw();
+ }
+ else if(k==='boxes'){
+  el.innerHTML=`<label>${S().volume} <input id="vol" type="number" value="6" min="0.1" step="0.1"></label>
+  <label>${S().boxVol} <input id="bv" type="number" value="0.06" min="0.01" step="0.01"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{$('out').textContent=S().boxes+' '+Math.ceil(Math.max(0.1,+$('vol').value)/Math.max(0.01,+$('bv').value))};
+  $('vol').oninput=upd;$('bv').oninput=upd;upd();
+ }
+ else if(k==='savings'){
+  el.innerHTML=`<label>${S().goal} <input id="goal" type="number" value="3000" min="1"></label>
+  <label>${S().months} <input id="mo" type="number" value="12" min="1"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{$('out').textContent=S().monthly+' '+num(Math.max(1,+$('goal').value)/Math.max(1,+$('mo').value))};
+  $('goal').oninput=upd;$('mo').oninput=upd;upd();
+ }
+ else if(k==='reading'){
+  el.innerHTML=`<label>${S().pagesLeft} <input id="pl" type="number" value="240" min="1"></label>
+  <label>${S().pagesDay} <input id="pd" type="number" value="20" min="1"></label><p id="out"></p>`+reference()+glossary();
+  const upd=()=>{const days=Math.ceil(Math.max(1,+$('pl').value)/Math.max(1,+$('pd').value));
+   const d=new Date(Date.now()+days*86400000);
+   $('out').textContent=S().days+' '+days+' · '+S().finish+' '+d.toLocaleDateString()};
+  $('pl').oninput=upd;$('pd').oninput=upd;upd();
+ }
+}
+function render(){
+ document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('lang').value=lang;
+ $('h1').textContent=`ARA ${D.num} · ${D.roleNames[lang]} · ${C().name[lang]}`;$('tag').textContent=C().tagline[lang];
+ $('toolH').textContent=S().tool+': '+D.toolTitle[lang];$('factsH').textContent=S().facts;$('q').placeholder=S().search;
+ $('quizH').textContent=S().quiz;$('check').textContent=S().check;$('notesH').textContent=S().notes;$('saveNote').textContent=S().save;$('home').textContent=S().home;
+ const favs=JSON.parse(localStorage.getItem(NS+'favs')||'[]');
+ const drawFacts=()=>{const q=$('q').value.toLowerCase();$('facts').innerHTML=C().facts.map((f,i)=>({f,i})).filter(x=>x.f[lang].toLowerCase().includes(q)).map(x=>`<div class="card">${escH(x.f[lang])} <button data-fav="${x.i}">${favs.includes(x.i)?'★':'☆'} ${S().fav}</button></div>`).join('');
+  $('facts').querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fav;const a=JSON.parse(localStorage.getItem(NS+'favs')||'[]');const j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);localStorage.setItem(NS+'favs',JSON.stringify(a));render()})};
+ $('q').oninput=drawFacts;drawFacts();
+ $('quiz').innerHTML=C().quiz.map((qq,i)=>`<div class="card"><p>${escH(qq.q[lang])}</p>${qq.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${escH(o[lang])}</label>`).join('')}</div>`).join('');
+ $('score').textContent=S().score+': '+(localStorage.getItem(NS+'score')||'0');
+ tool();
+}
+$('check').onclick=()=>{let sc=0;const fb=C().quiz.map((qq,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const ok=sel&&+sel.value===qq.answer;if(ok)sc++;return (i+1)+'. '+(ok?S().correct:S().wrong)});localStorage.setItem(NS+'score',sc);$('score').textContent=S().score+': '+sc+'/3';$('feedback').innerHTML=fb.join('<br>')};
+$('lang').onchange=e=>{lang=e.target.value;localStorage.setItem(NS+'lang',lang);render()};
+$('notes').value=localStorage.getItem(NS+'notes')||'';$('notes').oninput=e=>localStorage.setItem(NS+'notes',e.target.value);
+render();
+</script></body></html>
