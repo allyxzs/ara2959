@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Local data and exports (local-first agent: keep household data off git)
+*.local.json
+exports/
+backups/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and environment
+*.log
+.env
+.env.*
+!.env.example
